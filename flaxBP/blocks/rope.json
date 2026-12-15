@@ -1,5 +1,5 @@
 {
-	"format_version": "1.26.40",
+	"format_version": "1.26.70",
 	"minecraft:block": {
 		"description": {
 			"identifier": "flax:rope",
@@ -19,7 +19,7 @@
 				"destroy_chance_modifier": 20
 			},
 			"minecraft:destructible_by_mining": {
-				"seconds_to_destroy": 0.3
+				"base_time_to_destroy": 0.3
 			},
 			"minecraft:destructible_by_explosion": {
 				"explosion_resistance": 15
@@ -44,10 +44,12 @@
 					"rope_end": "q.block_state('flax:rope_end')" 
 				}
 			}, 
-			"minecraft:collision_box": {
-				"origin": [-2, 8, -2],
-				"size": [4, 8, 4]
-			},
+			"minecraft:collision_box": [
+				{
+					"min": [6, 8, 6],
+					"max": [10, 16, 10]
+				}
+			],
 			"minecraft:selection_box": {
 				"origin": [-2.0, 8.0, -2.0],
 				"size": [4.0, 8.0, 4.0]
@@ -72,6 +74,9 @@
 			"minecraft:sound": {
 				"sound": "cloth"
 			}
+			// "minecraft:climbable": {
+			// 	"can_climb ": true
+			// }
 		},
 		"permutations": [
 			{
@@ -82,10 +87,12 @@
 						"texture": "rope_anchor"
 						}
 					},
-					"minecraft:collision_box": {
-						"origin": [-2, 0, -2],
-						"size": [4, 16, 4]
-					},
+					"minecraft:collision_box": [
+						{
+							"min": [6, 0, 6],
+							"max": [10, 16, 10]
+						}
+					],
 					"minecraft:selection_box": {
 						"origin": [-2.0, 0.0, -2.0],
 						"size": [4.0, 16.0, 4.0]
